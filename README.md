@@ -28,29 +28,29 @@ Designed to monitor external service health (OpenAI, AWS, Stripe, etc.) with eff
 6. Docker
 
 ## **Project Structure**
-elite-status-monitor/
-│
-├── app/
-│   ├── core/
-│   │   └── engine.py
-│   │
-│   ├── providers/
-│   │   ├── base.py
-│   │   └── openai.py
-│   │
-│   ├── infrastructure/
-│   │   ├── http_client.py
-│   │   ├── state_store.py
-│   │   └── retry.py
-│   │
-│   ├── observability/
-│   │   ├── logging.py
-│   │   └── metrics.py
-│
-├── config.py
-├── main.py
-├── requirements.txt
-└── Dockerfile
+	elite-status-monitor/
+	│
+	├── app/
+	│   ├── core/
+	│   │   └── engine.py
+	│   │
+	│   ├── providers/
+	│   │   ├── base.py
+	│   │   └── openai.py
+	│   │
+	│   ├── infrastructure/
+	│   │   ├── http_client.py
+	│   │   ├── state_store.py
+	│   │   └── retry.py
+	│   │
+	│   ├── observability/
+	│   │   ├── logging.py
+	│   │   └── metrics.py
+	│
+	├── config.py
+	├── main.py
+	├── requirements.txt
+	└── Dockerfile
 **How It Works** :
 Monitoring engine runs asynchronously
 - Each provider:
