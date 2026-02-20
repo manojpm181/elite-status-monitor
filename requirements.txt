@@ -1,0 +1,11 @@
+httpx
+tenacity
+pydantic
+rich
+python-dotenv
+httpx
+tenacity
+python-dotenv
+pydantic
+rich
+prometheus-client
